@@ -10,3 +10,5 @@ Add a find by id method.  The column in the method is hightlighted red but that 
 Add delete by id. https://github.com/margaret-scheers/databasedemo/commit/8216b4887d350a22b1484091d3deacab10fe19ad
 
 add insert and update queries.  https://github.com/margaret-scheers/databasedemo/commit/373881d2061eec3898441427abb76eb93a6f217a
+
+custom row mapper. https://github.com/margaret-scheers/databasedemo/commit/3872d355a0341f7118b3930a42f74adb28405665
