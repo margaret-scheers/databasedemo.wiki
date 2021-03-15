@@ -17,3 +17,5 @@ use JPA to manage tables, add find by id and log sql query. https://github.com/m
 
 Add update insert and delete.  Update and insert use the same JPA call.    
 https://github.com/margaret-scheers/databasedemo/commit/0ad077af47967c994822fa178d90d262bbfe5b2e
+
+findAll is more complex. You need to create a named query first
