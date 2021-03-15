@@ -15,6 +15,8 @@ custom row mapper. https://github.com/margaret-scheers/databasedemo/commit/3872d
 
 use JPA to manage tables, add find by id and log sql query. https://github.com/margaret-scheers/databasedemo/commit/13d3cf8d999d1ea7f208054db93a5f54d774c22a
 
+Use jpa spring data instead of jpa to simplify the code further. It handles boiler plate data access for you
+
 Add update insert and delete.  Update and insert use the same JPA call.    
 https://github.com/margaret-scheers/databasedemo/commit/0ad077af47967c994822fa178d90d262bbfe5b2e
 
