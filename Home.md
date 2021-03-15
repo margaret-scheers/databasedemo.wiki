@@ -22,4 +22,4 @@ https://github.com/margaret-scheers/databasedemo/commit/0ad077af47967c994822fa17
 
 findAll is more complex. You need to create a named query first.  https://github.com/margaret-scheers/databasedemo/commit/16a3ce10c008d32c06d34b87c726f20ddb263bd2
 
-use springdatajpa to remove boiler plate data accesshttps://github.com/margaret-scheers/databasedemo/commit/4e0c671f853f555b410416157a2a809f3bb766d4
+use springdatajpa to remove boiler plate data access. https://github.com/margaret-scheers/databasedemo/commit/4e0c671f853f555b410416157a2a809f3bb766d4
