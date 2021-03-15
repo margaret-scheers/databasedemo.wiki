@@ -13,4 +13,4 @@ add insert and update queries.  https://github.com/margaret-scheers/databasedemo
 
 custom row mapper. https://github.com/margaret-scheers/databasedemo/commit/3872d355a0341f7118b3930a42f74adb28405665
 
-use JPA to manage tables, add find by id and log sql query 
+use JPA to manage tables, add find by id and log sql query. https://github.com/margaret-scheers/databasedemo/commit/13d3cf8d999d1ea7f208054db93a5f54d774c22a
